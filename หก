@@ -1,0 +1,126 @@
+ <!DOCTYPE html>
+ <html lang="th">
+ <head>
+ <meta charset="UTF-8">
+ <meta name="viewport" content="width=device-width, initial-scale=1.0">
+ <title>ท่อท่ งเที่ยที่ วลํา ปาง - เมือมื งรถม้าม้</title>
+ <link rel="stylesheet" href="styles.css">
+ </head>
+ <body>
+ <!-- Header และ Navigation -->
+ <header>
+<div class="container">
+<div class="logo">
+<h1>🐘 ลํา ปาง เมือมื งรถม้าม้</h1>
+</div>
+<nav>
+ <ul>
+ <li><a href="index.html" class="active">หน้าน้แรก🏠</a></li>
+ <li><a href="wat-phra-that.html">วัดวั พระธาตุฯตุ 🛕</a></li>
+ <li><a href="kad-kong-ta.html">ตลาดกาดก้อก้ งต้าต้💹</a></li>
+ <li><a href="elephant-center.html">ศูนศู ย์อย์ นุรักษ์ช้าช้ง🦣</a></li>
+ <li><a href="contact.html">ติดติ ต่อต่ เรา</a></li>
+ </ul>
+ </nav>
+ </div>
+ </header>
+
+ <!-- Hero Section -->
+ <section class="hero">
+<div class="hero-content">
+ <h2>ยินยิ ดีต้ดี อต้นรับสู่ลําสู่ ลํา ปาง</h2>
+<p>เมือมื งแห่งห่ วัฒวั นธรรมล้าล้นนา รถม้าม้ และช้าช้งไทย</p>
+ <a href="#attractions" class="btn">เริ่มริ่ ต้นต้ สํา รวจ</a>
+ </div>
+</section>
+
+ <!-- เกี่ยกี่ วกับกั ลํา ปาง -->
+<section class="about" id="attractions"> <div class="container">
+ <h2 class="section-title">เกี่ยกี่ วกับกั จังหวัดวั ลํา ปาง</h2> <div class="content-wrapper">
+ <div class="content-text">
+ <p>จังหวัดวั ลํา ปางเป็นจังหวัดวั ที่มีที่ เมีอกลักลั ษณ์เณ์ฉพาะตัวตั ตั้งตั้อยู่ทยู่ างภาคเหนือนื ของประเทศไทย มี
+ประวัติวั ศติ าสตร์อัร์ นอั ยาวนาน เป็นเมือมื งที่มีที่ วัมีฒวั นธรรมล้าล้นนาที่ยัที่ งยัคงอนุรักษ์ไว้อว้ ย่าย่ งดี<ดี/p>
+ <p>ลํา ปางเป็นเมือมื งเดียดี วในประเทศไทยที่ยัที่ งยัคงมีรมีถม้าม้ใช้เช้ป็นพาหนะในเมือมื ง นอกจากนี้ยันี้ งยัเป็น
+แหล่งล่ อนุรักษ์ช้าช้งไทยที่สําที่ สํา คัญคั ของประเทศอีกอี ด้วด้ย</p>
+</div>
+<div class="content-image">
+<img src="images/lampang1.jpg" alt="ลํา ปาง">
+</div>
+ </div>
+ </div>
+ </section>
+
+ <!-- แหล่งล่ ท่อท่ งเที่ยที่ วยอดนิยนิ ม -->
+ <section class="attractions">
+ <div class="container">
+ <h2 class="section-title">แหล่งล่ ท่อท่ งเที่ยที่ วยอดนิยนิ ม</h2>
+
+ <!-- สถานที่ 1 -->
+ <div class="attraction-item">
+ <div class="attraction-image">
+ <img src="images/Watphrathatlampangluang.jpg" alt="วัดวั พระธาตุลําตุ ลํา ปางหลวง">
+</div>
+ <div class="attraction-content">
+ <h3>วัดวั พระธาตุลําตุ ลํา ปางหลวง</h3>
+ <p>วัดวั พระธาตุลําตุ ลํา ปางหลวงเป็นวัดวั ที่มีที่ คมี วามสํา คัญคั ทางประวัติวั ศติ าสตร์แร์ ละศิลศิ ปะล้าล้นนา มีพร มี ะธาตุ
+เจดีย์ดีที่ย์ สที่ วยงามและเป็นสัญสั ลักลั ษณ์ขณ์ องจังหวัดวั ลํา ปาง</p>
+ <a href="wat-phra-that.html" class="btn-link">อ่าอ่ นต่อต่ →</a>
+ </div>
+ </div>
+
+<!-- สถานที่ 2 -->
+ div class="attraction-item reverse">
+ <div class="attraction-content">
+ <h3>ตลาดกาดก้อก้ งต้าต้</h3>
+ <p>ตลาดโบราณริมริ แม่น้ําม่ น้ํา วังวัที่มีที่ อมี ายุกยุ ว่าว่ 100 ปี เป็นแหล่งล่ รวมของอาหารพื้นพื้ เมือมื งและของฝาก
+ลํา ปาง บรรยากาศย้อย้นยุคยุ ที่น่ที่ น่าประทับทั ใจ</p>
+<a href="kad-kong-ta.html" class="btn-link">อ่าอ่ นต่อต่ →</a>
+</div>
+<div class="attraction-image">
+<img src="images/KadKongTa.jpg" alt="ตลาดกาดก้อก้ งต้าต้">
+</div>
+</div>
+
+<!-- สถานที่ 3 -->
+<div class="attraction-item">
+<div class="attraction-image">
+<img src="images/changthai1.jpg" alt="ศูนศู ย์อย์ นุรักษ์ช้าช้งไทย">
+</div>
+<div class="attraction-content">
+<h3>ศูนศู ย์อย์ นุรักษ์ช้าช้งไทย</h3>
+<p>ศูนศู ย์อย์ นุรักษ์ช้าช้งไทยแห่งห่ ชาติที่ติ ใที่ หญ่ที่ญ่ สุที่ ดสุ ในประเทศไทย เป็นสถานที่เที่ รียรีนรู้เรู้กี่ยกี่ วกับกั ช้าช้งไทย
+และโครงการอนุรักษ์ช้าช้งต่าต่ งๆ</p>
+<a href="elephant-center.html" class="btn-link">อ่าอ่ นต่อต่ →</a>
+</div>
+</div>
+</div>
+</section>
+
+<!-- Footer -->
+<footer>
+<div class="container">
+<div class="footer-content">
+<div class="footer-section">
+<h3>เกี่ยกี่ วกับกั เรา</h3>
+
+<p>เว็บไซต์ท่ต์ อท่ งเที่ยที่ วลํา ปาง ให้ข้ห้ อข้มูลมู แหล่งล่ ท่อท่ งเที่ยที่ วและวัฒวั นธรรมในจังหวัดวั ลํา ปาง</p>
+</div>
+<div class="footer-section">
+<h3>เมนูหลักลั </h3>
+<ul>
+<li><a href="index.html">หน้าน้แรก</a></li>
+<li><a href="contact.html">ติดติ ต่อต่ เรา</a></li>
+</ul>
+</div>
+<div class="footer-section">
+<h3>ติดติ ตามเรา</h3>
+<p>Facebook | Instagram | Twitter</p>
+</div>
+</div>
+<div class="footer-bottom">
+<p>&copy; 2024 ท่อท่ งเที่ยที่ วลํา ปาง. สร้าร้งด้วด้ย ❤️ โดยนักเรียรีน ป.6</p>
+</div>
+</div>
+</footer>
+</body>
+</html>
